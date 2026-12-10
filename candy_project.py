@@ -9,11 +9,8 @@ Original file is located at
 
 import numpy as np
 import pandas as pd
-from google.colab import files
 
-uploaded = files.upload()  # Upload 'Nassau Candy Distributor.csv'
-df = pd.read_csv("Nassau Candy Distributor.csv")
-
+df = pd.read_csv("nassau_candy_distributor.csv")
 factory_map = {
     "Wonka Bar - Nutty Crunch Surprise": "Lot's O' Nuts",
     "Wonka Bar - Fudge Mallows": "Lot's O' Nuts",
